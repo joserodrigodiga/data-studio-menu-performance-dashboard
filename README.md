@@ -18,8 +18,8 @@ Data Studio (formerly Looker Studio), Google Sheets
 - **Filters:** date range, category and item
 
 ## Screenshots
-![Dashboard overview](menu-dashboard-overview.png)
-![Filtered view](menu-dashboard-filtered.png)
+**Dashboard overview**![Dashboard overview](menu-dashboard-overview.png)
+**Filtered view**![Filtered view](menu-dashboard-filtered.png)
 
 ## Key findings
 - Candidates: S2, S4, RT1, RT4, and RT5 rank highest in their groups on daily units, trend, and consistency.
