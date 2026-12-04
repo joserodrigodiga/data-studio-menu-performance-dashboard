@@ -22,10 +22,9 @@ Data Studio (formerly Looker Studio), Google Sheets
 **Filtered view**![Filtered view](menu-dashboard-filtered.png)
 
 ## Key findings
-- Candidates: S2, S4, RT1, RT4, and RT5 rank highest in their groups on daily units, trend, and consistency.
-- S4 sells the most per day, followed by RT5 and S2.
+- S2, S4, RT1, RT4, and RT5 rank highest in their groups on daily units, trend, and consistency.
 - Sandwich-Combo is the largest category at 39% of revenue.
-- Revenue peaked in Jan and Jul 2026, and recent sales per open day are up 35.7%.
+- Sales peaked in Jan and Jul 2026, and sales per open day rose 35.7% recently.
 
 ## How it was built
 - Converted the Excel workbook to Google Sheets
