@@ -31,14 +31,10 @@ Data Studio (formerly Looker Studio), Google Sheets
 - Connected Cleaned Data, Calendar, Summary, Ranking, Category, and Weekday.
 - Pasted formulas as values where conversion broke them.
 
-## Limitations
-- No cost data: Items were ranked by sales performance, not pprofit.
-- Data period: Sales end Sep 30, 2026. Items were compared from Sep 1, 2025, when all 9 were on the menu.
-- Shorter rice topper history: Rice toppers launched in September 2025, so they have less history than sandwiches. Their early trend may include launch ramp-up.
-- Store operations: Sundays and owner-confirmed closures were excluded. Days with no recorded sales were counted as open days with zero sales.
-- Franchise influence: Sales of the franchised brand may affect these items' sales (for example, add-on purchases). This could not be measured.
-- Candidates, not final decisions: Results are candidates for the 2027 menu, pending margin review, owner feedback, prep time, and ingredient availability.
-- Figures are scaled to protect business data.
+## Key Limitations
+- No cost data, so Items were ranked by sales, not profit.
+- Data ends Sep 30, 2026. Sundays and closures were excluded.
+- Franchise sales may influence results and were not measured.
 
 ## Files
 - `menu-dashboard-overview.png`, `menu-dashboard-filtered.png`: screenshots
