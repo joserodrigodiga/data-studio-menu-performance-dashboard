@@ -21,15 +21,15 @@ Data Studio (formerly Looker Studio), Google Sheets
 **Dashboard overview**![Dashboard overview](menu-dashboard-overview.png)
 **Filtered view**![Filtered view](menu-dashboard-filtered.png)
 
-## Key findings
-- S2, S4, RT1, RT4, and RT5 rank highest in their groups on daily units, trend, and consistency.
-- Sandwich-Combo is the largest category at 39% of revenue.
-- Sales peaked in Jan and Jul 2026, and sales per open day rose 35.7% recently.
-
 ## How it was built
 - Converted the Excel workbook to Google Sheets
 - Connected Cleaned Data, Calendar, Summary, Ranking, Category, and Weekday.
 - Pasted formulas as values where conversion broke them.
+
+## Key findings
+- Cheese Burger (S2), Cheese Burger & Fries (S4), Hotsilog Topper (RT1), Sharksfin Topper (RT4), and Overload Topper (RT5) rank highest in their groups on daily units, trend, and consistency.
+- Sandwich-Combo is the largest category at 39% of revenue.
+- Sales peaked in Jan and Jul 2026, and sales per open day rose 35.7% recently.
 
 ## Key Limitations
 - No cost data, so Items were ranked by sales, not profit.
